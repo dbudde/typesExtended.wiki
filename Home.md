@@ -96,8 +96,15 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 
    Converts multiple date string formats to a Date object. (2019-01-22, 2019-01-22 19:23:33, 2/5/2019, 10/17/2019 22:32:00) 
 
-   `myDate.convertToDate("10/17/2019 22:32:0");`
+   `myDate.convertToDate("10/17/2019 22:32:00");`
 
+* **dateDiff**(datePart, date) or **diff**(datePart, date) / (instance)
+
+   Compares two dates and determines the **datePart** difference between the two. Will round down to the nearest whole **datePart**.
+
+   `myDate.dateDiff("d", compareDate)` - The difference in days between two dates.
+
+   `myDate.diff("h", compareDate)` - The difference in hours between two dates.
 
 
 
