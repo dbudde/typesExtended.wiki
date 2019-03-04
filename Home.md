@@ -37,14 +37,15 @@ Date Part is used in quite a few of the date methods listed below. The Date Part
 A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are
 <u>underlined</u>.
 
-* **t** - Single character time marker (A or P)
-* **tt**, **__A__** - Dual character time marker (AM or PM)
-* **__a__** - Dual character lower case time marker (am or pm)
+
 * **l**, **__u__**, **__v__** - Milliseconds. (__u__ is actually used for microseconds in PHP)
 
 <div>
    <ul>
       <li><strong>t</strong> - Single character time marker (A or P)</li>
+      <li><strong>tt</strong>, <strong><u>A</u></strong> - Dual character time marker (AM or PM)</li>
+      <li><strong><u>a</u></strong> - Dual character lower case time marker (am or pm)</li>
+      <li><strong>l</strong>, <strong><u>u</u></strong>, <strong><u>v</u></strong> - Milliseconds. (__u__ is actually used for microseconds in PHP)</li>
    </ul>
 </div>
 
