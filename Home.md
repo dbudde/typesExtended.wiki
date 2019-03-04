@@ -13,6 +13,7 @@ An instance based method on the other hand can only be called on an instance of 
 
 # Boolean
 * **toBoolean()** (static)
+
 abc
 
 
