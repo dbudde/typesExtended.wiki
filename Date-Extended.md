@@ -96,7 +96,7 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 
    `myDate.day();`
 
-<div><br /><br /></div>
+<div><br /></div>
 
 * **dayOfWeek**() / (instance)
 
