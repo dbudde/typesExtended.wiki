@@ -35,17 +35,18 @@ Date Part is used in quite a few of the date methods listed below. The Date Part
 
 ## Date Masks for Formatting
 A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are
-<u>underlined</u>.
-
-
-* **l**, **__u__**, **__v__** - Milliseconds. (__u__ is actually used for microseconds in PHP)
+<u>underlined</u>. Where a PHP format would conflict with an existing format, the PHP format is omitted.
 
 <div>
    <ul>
       <li><strong>t</strong> - Single character time marker (A or P)</li>
       <li><strong>tt</strong>, <strong><u>A</u></strong> - Dual character time marker (AM or PM)</li>
       <li><strong><u>a</u></strong> - Dual character lower case time marker (am or pm)</li>
-      <li><strong>l</strong>, <strong><u>u</u></strong>, <strong><u>v</u></strong> - Milliseconds. (__u__ is actually used for microseconds in PHP)</li>
+      <li><strong>l</strong>, <strong><u>u</u></strong>, <strong><u>v</u></strong> - Milliseconds. (<strong><u>u</u></strong> is actually used for microseconds in PHP)</li>
+      <li><strong>s</strong> - Seconds without leading zeros.</li>
+      <li><strong>ss</strong> - Seconds with leading zeros.</li>
+      <li><strong>n</strong> - Minutes without leading zeros.</li>
+      <li><strong>nn</strong>, <strong><u>i</u></strong> - Minutes with leading zeros.</li>
    </ul>
 </div>
 
