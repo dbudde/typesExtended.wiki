@@ -56,6 +56,10 @@ A Date Mask represents the output format of a date. This was heavily influenced 
    <h4>Day</h4>
    <ul>
       <li><strong><u>S</u></strong> - The suffix for the day of the month. (1<strong>st</strong>, 2<strong>nd</strong>, 3<strong>rd</strong>, 4<strong>th</strong>)</li>
+      <li><strong>d</strong>, <strong><u>j</u></strong> - Day of month without leading zeros. (1 - 31)</li>
+      <li><strong>dd</strong> - Day of month with leading zeros. (01 - 31)</li>
+      <li><strong>ddd</strong>, <strong><u>D</u></strong> - Day of week abbreviated. (Mon - Sun)</li>
+      <li><strong>dddd</strong> - Day of week.</li>
    </ul>
 </div>
 
