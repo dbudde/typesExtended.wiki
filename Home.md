@@ -47,6 +47,10 @@ A Date Mask represents the output format of a date. This was heavily influenced 
       <li><strong>ss</strong> - Seconds with leading zeros.</li>
       <li><strong>n</strong> - Minutes without leading zeros.</li>
       <li><strong>nn</strong>, <strong><u>i</u></strong> - Minutes with leading zeros.</li>
+      <li><strong>H</strong>, <strong><u>G</u></strong> - 24 hour format without leading zeros. (0 - 24)</li>
+      <li><strong>HH</strong> - 24 hour format with leading zeros. (00 - 24)</li>
+      <li><strong>h</strong>, <strong><u>g</u></strong> - 12 hour format without leading zeros. (0 - 12)</li>
+      <li><strong>hh</strong> - 12 hour format with leading zeros. (00 - 12)</li>
    </ul>
 </div>
 
