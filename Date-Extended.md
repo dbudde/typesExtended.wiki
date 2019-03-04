@@ -100,10 +100,20 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 
    `myDate.day();`
 
-<div></div>
+<div><br /></div>
 
 * **dayOfWeek**() / (instance)
 
    Returns the day of the week. (1 - 7)
 
    `myDate.dayOfWeek();`
+
+<div><br /></div>
+
+* **dayOfWeekAsString**(dayOfWeek, abbreviate) / (instance)
+   * **dayOfWeek** - (1 - 7) will override the current date.
+   * **abbreviate** - (true or false) determines if it should return the abbreviated version of the string.
+
+   Returns the day of the week as a string. (Monday - Sunday or Mon - Sun)
+
+   `myDate.dayOfWeekAsString();`
