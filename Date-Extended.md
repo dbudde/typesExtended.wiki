@@ -66,21 +66,21 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 
    `myDate.add("y", -1)` - Subtract 1 year.
 
-
+<div><br /></div>
 * **addDays**(days) / (instance)
 
    Adds the number days given to the date. Convenience method for **add()**.
 
    `myDate.addDays(24);`
 
-
+<div><br /></div>
 * **convertToDate**(dateString) / (both)
 
    Converts multiple date string formats to a Date object. (2019-01-22, 2019-01-22 19:23:33, 2/5/2019, 10/17/2019 22:32:00) 
 
    `myDate.convertToDate("10/17/2019 22:32:00");`
 
-
+<div><br /></div>
 * **dateDiff**(datePart, date) or **diff**(datePart, date) / (instance)
 
    Compares two dates and determines the **datePart** difference between the two. Will round down to the nearest whole **datePart**.
@@ -89,7 +89,7 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 
    `myDate.diff("h", compareDate);` - The difference in hours between two dates.
 
-
+<div><br /></div>
 * **day**() / (instance)
 
    Returns the day of the month. (1 - 31)
@@ -97,7 +97,6 @@ A Date Mask represents the output format of a date. This was heavily influenced 
    `myDate.day();`
 
 <div><br /></div>
-
 * **dayOfWeek**() / (instance)
 
    Returns the day of the week. (1 - 7)
