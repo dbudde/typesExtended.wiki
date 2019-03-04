@@ -82,7 +82,18 @@ A Date Mask represents the output format of a date. This was heavily influenced 
    Adds or subtracts time based on the **amount** and **datePart**.
 
    `myDate.add("d", 24)` - Add 24 days.
+
    `myDate.add("y", -1)` - Subtract 1 year.
+
+* **addDays**(days) / (instance)
+   Adds the number days given to the date. Convenience method for **add()**.
+
+   `myDate.addDays(24);`
+
+* **convertToDate**(dateString) / (both)
+   Converts multiple date string formats to a Date object. (2019-01-22, 2019-01-22 19:23:33, 2/5/2019, 10/17/2019 22:32:00) 
+
+   `myDate.convertToDate("10/17/2019 22:32:0");`
 
 
 
