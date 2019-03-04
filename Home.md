@@ -12,7 +12,7 @@ An instance based method on the other hand can only be called on an instance of 
 `*myNum.doSomething();*`
 
 # Boolean
-* **toBoolean()** (static)
+* **toBoolean()** / (static)
 
    Converts the following into a Boolean. String case does not matter. (true, false, "true", "false", 0, 1, "0", "1", "Yes", "No)
 
@@ -76,7 +76,13 @@ A Date Mask represents the output format of a date. This was heavily influenced 
    </ul>
 </div>
 
+## Date Methods
 
+* **add**(datePart, amount) / (instance)
+   Adds or subtracts time based on the **amount** and **datePart**.
+
+   `myDate.add("d", 24)` - Add 24 days.
+   `myDate.add("y", -1)` - Subtract 1 year.
 
 
 
