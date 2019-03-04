@@ -95,8 +95,9 @@ A Date Mask represents the output format of a date. This was heavily influenced 
    Returns the day of the month. (1 - 31)
 
    `myDate.day();`
-<br />
-<br />
+
+<div><br /><br /></div>
+
 * **dayOfWeek**() / (instance)
 
    Returns the day of the week. (1 - 7)
