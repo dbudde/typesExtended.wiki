@@ -34,12 +34,12 @@ Date Part is used in quite a few of the date methods listed below. The Date Part
 * **year** (y, year)
 
 ## Date Masks for Formatting
-A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are _italicized_.
+A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are __underlined__.
 
 * **t** - Single character time marker (A or P)
-* **tt**, **_A_** - Dual character time marker (AM or PM)
-* **_a_** - Dual character lower case time marker (am or pm)
-* **l**, **_u_**, **_v_** - Milliseconds. (_u_ is actually used for microseconds in PHP)
+* **tt**, **__A__** - Dual character time marker (AM or PM)
+* **__a__** - Dual character lower case time marker (am or pm)
+* **l**, **__u__**, **__v__** - Milliseconds. (__u__ is actually used for microseconds in PHP)
 
 
 
