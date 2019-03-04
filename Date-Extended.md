@@ -117,3 +117,139 @@ A Date Mask represents the output format of a date. This was heavily influenced 
    Returns the day of the week as a string. (Monday - Sunday or Mon - Sun)
 
    `myDate.dayOfWeekAsString();`
+
+<div><br /></div>
+
+* **dayOfYear**() / (instance)
+
+   Returns the day of the year. (1 - 365)
+
+   `myDate.dayOfYear();`
+
+<div><br /></div>
+
+* **daysInMonth**(year, month) / (instance)
+   * **year** - Overrides the year in the current date.
+   * **month** - Overrides the month in the current date.
+
+   Returns the total days in a given month. (1 - 31)
+
+   `myDate.daysInMonth();`
+
+<div><br /></div>
+
+* **daySuffix**() / (instance)
+
+   Returns the suffix for the day of the month. (st, nd, rd, th)
+
+   `myDay = myDate.day() + myDate.daySuffix();`
+
+<div><br /></div>
+
+* **formatDate**(mask) / (instance)
+   * **mask** - The mask to use in formatting the date.
+
+   Returns the mask with the appropriate date segments replaced.
+
+   `myDate.formatDate("yyyy-mm-dd");  // 2019-03-04`
+
+<div><br /></div>
+
+* **format**(mask) or **formatDateTime**(mask) / (instance)
+   * **mask** - The mask to use in formatting the date. Defaults to (yyyy-mm-dd hh:mm:ss).
+
+   Returns the mask with the appropriate date segments replaced.
+
+   `myDate.format();  // 2019-03-04 02:00:00`
+
+<div><br /></div>
+
+* **formatTime**(mask) / (instance)
+   * **mask** - The mask to use in formatting the time.
+
+   Returns the mask with the appropriate time segments replaced.
+
+   `myDate.formatTime("HH:mm");  // 23:04`
+
+<div><br /></div>
+
+* **hour**(twentyFourHour) / (instance)
+   * **twentyFourHour** - Determines whether to return (false: 1 - 12) or (true: 0 - 23). Defaults to (true).
+
+   Returns the hour of the day.
+
+   `myDate.hour();`
+
+<div><br /></div>
+
+* **isDate**(date) / (both)
+   * **date** - A date to test and override the current date.
+
+   Tests to see if a variables is an instance of Date and is not NaN.
+
+   `Date.isDate(myDate);`
+
+   `myDate.isDate();`
+
+<div><br /></div>
+
+* **millisecond**() / (instance)
+
+   Returns the milliseconds of the current date. (0 - 999)
+
+   `myDate.millisecond();`
+
+<div><br /></div>
+
+* **minute**() / (instance)
+
+   Returns the minute of the current date. (0 - 59)
+
+   `myDate.minute();`
+
+<div><br /></div>
+
+* **month**() / (instance)
+
+   Returns the month of the current date. (1 - 12)
+
+   `myDate.month();`
+
+<div><br /></div>
+
+* **monthAsString**(month, abbreviate) / (instance)
+   * **month** - A month to override the current month. (1 - 12)
+   * **abbreviate** - Whether to abbreviate (true: Jan - Dec) or not (false: January - December). Default is (false).
+
+   Returns the month as a string.
+
+   `myDate.monthAsString();`
+
+   `myDate.monthAsString(null, true);`
+
+   `myDate.monthAsString(11);`
+
+<div><br /></div>
+
+* **second**() / (instance)
+
+   Returns the second of the current date. (0 - 59)
+
+   `myDate.second();`
+
+<div><br /></div>
+
+* **setDateTime**(datetime) / (instance)
+   * **datetime** - The datetime string to use to set the current date object. Expected format (yyyy-mm-dd HH:mm:ss).
+
+   Sets the current date object to the datetime that is given.
+
+   `myDate.setDateTime("2019-03-04 02:00:00");`
+
+<div><br /></div>
+
+* **year**() / (instance)
+
+   Returns the year of the current date. (Ex: 2019)
+
+   `myDate.year();`
