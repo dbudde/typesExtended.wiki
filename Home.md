@@ -38,6 +38,7 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 <u>underlined</u>. Where a PHP format would conflict with an existing format, the PHP format is omitted.
 
 <div>
+   <h4>Time</h4>
    <ul>
       <li><strong>t</strong> - Single character time marker (A or P)</li>
       <li><strong>tt</strong>, <strong><u>A</u></strong> - Dual character time marker (AM or PM)</li>
@@ -52,7 +53,7 @@ A Date Mask represents the output format of a date. This was heavily influenced 
       <li><strong>h</strong>, <strong><u>g</u></strong> - 12 hour format without leading zeros. (0 - 12)</li>
       <li><strong>hh</strong> - 12 hour format with leading zeros. (00 - 12)<br /></li>
    </ul>
-   <h3>Day</h3>
+   <h4>Day</h4>
    <ul>
       <li><strong><u>S</u></strong> - The suffix for the day of the month. (1<strong>st</strong>, 2<strong>nd</strong>, 3<strong>rd</strong>, 4<strong>th</strong>)</li>
    </ul>
