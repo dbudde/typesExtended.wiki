@@ -12,4 +12,11 @@ An instance based method on the other hand can only be called on an instance of 
 `*myNum.doSomething();*`
 
 # Boolean
-* **toBoolean()**
+* **toBoolean()** (static)
+abc
+
+
+
+
+
+
