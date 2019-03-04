@@ -14,7 +14,7 @@ An instance based method on the other hand can only be called on an instance of 
 # Boolean
 * **toBoolean()** (static)
 
-abc
+   Converts the following into a Boolean. String case does not matter. (true, false, "true", "false", 0, 1, "0", "1", "Yes", "No)
 
 
 
