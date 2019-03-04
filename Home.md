@@ -16,6 +16,32 @@ An instance based method on the other hand can only be called on an instance of 
 
    Converts the following into a Boolean. String case does not matter. (true, false, "true", "false", 0, 1, "0", "1", "Yes", "No)
 
+   Ex: `Boolean.toBoolean("Yes");`
+
+# Date
+The Date type has the largest number of helper methods and they were heavily influenced by my experience with ColdFusion. I have added additional support to the format methods so that PHP formats can be used also. My main goal with this type was to make date formatting easier, date math easier, and add some functionality to make certain string to date conversion easier.
+
+## Date Parts
+Date Part is used in quite a few of the date methods listed below. The Date Part represents the portion of the date to show in a format method. What follows is the definitions for the Date Parts.
+
+* **millisecond** (ms, l, milli, millisecond)
+* **second** (s, sec, second)
+* **minute** (n, min, minute)
+* **hour** (h, hour)
+* **day** (d, day)
+* **week** (w, week)
+* **month** (m, mon, month)
+* **year** (y, year)
+
+## Date Masks for Formatting
+A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are _italicized_.
+
+* **t** - Single character time marker (A or P)
+* **tt**, **_A_** - Dual character time marker (AM or PM)
+* **_a_** - Dual character lower case time marker (am or pm)
+* **l**, **_u_**, **_v_** - Milliseconds. (_u_ is actually used for microseconds in PHP)
+
+
 
 
 
