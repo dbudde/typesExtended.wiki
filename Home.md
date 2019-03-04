@@ -51,7 +51,7 @@ A Date Mask represents the output format of a date. This was heavily influenced 
       <li><strong>H</strong>, <strong><u>G</u></strong> - 24 hour format without leading zeros. (0 - 24)</li>
       <li><strong>HH</strong> - 24 hour format with leading zeros. (00 - 24)</li>
       <li><strong>h</strong>, <strong><u>g</u></strong> - 12 hour format without leading zeros. (0 - 12)</li>
-      <li><strong>hh</strong> - 12 hour format with leading zeros. (00 - 12)<br /></li>
+      <li><strong>hh</strong> - 12 hour format with leading zeros. (00 - 12)</li>
    </ul>
    <h4>Day</h4>
    <ul>
@@ -68,6 +68,11 @@ A Date Mask represents the output format of a date. This was heavily influenced 
       <li><strong>mm</strong> - Month as a number with leading zero. (01 - 12)</li>
       <li><strong>mmm</strong>, <strong><u>M</u></strong> - Month as an abbreviated string. (Jan - Dec)</li>
       <li><strong>mmmm</strong>, <strong><u>F</u></strong> - Month as a string. (January - December)</li>
+   </ul>
+   <h4>Year</h4>
+   <ul>
+      <li><strong>yy</strong>, <strong><u>y</u></strong> - Two digit year representation. (19)</li>
+      <li><strong>yyyy</strong>, <strong><u>Y</u></strong> - Four digit year representation. (2019)</li>
    </ul>
 </div>
 
