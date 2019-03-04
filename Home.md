@@ -14,6 +14,8 @@ An instance based method on the other hand can only be called on an instance of 
 # Extended Types
 * [Boolean Extended](https://github.com/dbudde/typesExtended/wiki/Boolean-Extended)
 * [Date Extended](https://github.com/dbudde/typesExtended/wiki/Date-Extended)
+* [Number Extended](https://github.com/dbudde/typesExtended/wiki/Number-Extended)
+* [String Extended](https://github.com/dbudde/typesExtended/wiki/String-Extended)
 
 
 
