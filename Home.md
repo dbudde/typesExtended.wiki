@@ -41,6 +41,12 @@ A Date Mask represents the output format of a date. This was heavily influenced 
 * **__a__** - Dual character lower case time marker (am or pm)
 * **l**, **__u__**, **__v__** - Milliseconds. (__u__ is actually used for microseconds in PHP)
 
+<div>
+   <ul>
+      <li><strong>t</strong> - Single character time marker (A or P)</li>
+   </ul>
+</div>
+
 
 
 
