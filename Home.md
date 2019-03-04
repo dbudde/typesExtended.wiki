@@ -34,8 +34,8 @@ Date Part is used in quite a few of the date methods listed below. The Date Part
 * **year** (y, year)
 
 ## Date Masks for Formatting
-A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are colored 
-<span style="color: #197213;"><strong>green</strong></span>.
+A Date Mask represents the output format of a date. This was heavily influenced by ColdFusion's **dateFormat()** and **timeFormat()** methods, but an attempt has been made here to include PHP formats as well. PHP specific formats are
+<u>underlined</u>.
 
 * **t** - Single character time marker (A or P)
 * **tt**, **__A__** - Dual character time marker (AM or PM)
