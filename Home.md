@@ -50,7 +50,8 @@ A Date Mask represents the output format of a date. This was heavily influenced 
       <li><strong>H</strong>, <strong><u>G</u></strong> - 24 hour format without leading zeros. (0 - 24)</li>
       <li><strong>HH</strong> - 24 hour format with leading zeros. (00 - 24)</li>
       <li><strong>h</strong>, <strong><u>g</u></strong> - 12 hour format without leading zeros. (0 - 12)</li>
-      <li><strong>hh</strong> - 12 hour format with leading zeros. (00 - 12)</li>
+      <li><strong>hh</strong> - 12 hour format with leading zeros. (00 - 12)<br /></li>
+      <li><strong><u>S</u></strong> - The suffix for the day of the month. (1**st**, 2**nd**, 3**rd**, 4**th**)</li>
    </ul>
 </div>
 
